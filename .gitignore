@@ -1,0 +1,11 @@
+node_modules/
+dist/
+out/
+.next/
+.vinext/
+.wrangler/
+.env*
+!.env.example
+*.tsbuildinfo
+worker/
+vite.config.ts
