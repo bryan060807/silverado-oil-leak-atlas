@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "silverado-oil-leak-atlas",
+  "name": "silverado-oil-leak-atlas1",
   "compatibility_date": "2026-07-26",
   "assets": {
     "directory": "./out",
