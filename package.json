@@ -14,7 +14,7 @@
     "lint": "eslint . --ignore-pattern out --ignore-pattern .next"
   },
   "dependencies": {
-    "next": "16.2.6",
+    "next": "16.3.1",
     "react": "19.2.6",
     "react-dom": "19.2.6"
   },
@@ -27,7 +27,7 @@
     "eslint-config-next": "16.2.6",
     "tailwindcss": "4.2.1",
     "typescript": "5.9.3",
-    "wrangler": "4.92.0"
+    "wrangler": "4.123.0"
   },
   "type": "module",
   "displayName": "Silverado Oil Leak Atlas"
